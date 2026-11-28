@@ -21,12 +21,11 @@ function src(s: Skill) {
     : `https://devicons.io/devicons/icons/${s.slug}.svg`;
 }
 
-// Total items: 69 skills
+// Total items: 60 skills
 const skills: Skill[] = [
   // ─── 1. Languages & Core (7) ──────────────────────
   { name: 'TypeScript',      icon: 'ts' },
   { name: 'JavaScript',      icon: 'js' },
-  { name: 'Java',            icon: 'java' },
   { name: 'C#',              icon: 'cs' },
   { name: 'HTML',            icon: 'html' },
   { name: 'CSS',             icon: 'css' },
@@ -36,55 +35,53 @@ const skills: Skill[] = [
   { name: 'Next.js',         icon: 'nextjs' },
   { name: 'Vite',            icon: 'vite' },
   { name: 'Tailwind',        icon: 'tailwind' },
-  { name: 'Dotnet',          icon: 'dotnet' },
+  { name: '.NET',          icon: 'dotnet' },
   { name: 'Astro',           icon: 'astro' },
-  { name: 'Bootsrap',        icon: 'bootstrap' },
-  { name: 'Shadcn-ui',       slug: 'shadcn-ui', bg: '#ffffff' },
-  { name: 'Tanstack',        slug: 'tanstack-icon', bg: '#ffffff' },
+  { name: 'Bootstrap',        icon: 'bootstrap' },
+  { name: 'shadcn/ui',       slug: 'shadcn-ui', bg: '#ffffff' },
   { name: 'Canva',           slug: 'canva' },
 
   // ─── 3. Backend, APIs & Networking (11) ───────────
   { name: 'Node.js',         icon: 'nodejs' },
   { name: 'Express',         icon: 'express' },
   { name: 'Hono',            slug: 'hono' },
-  { name: 'Axios',           slug: 'axios', bg: '#ffffff' },
-  { name: 'Fetch',           slug: 'fetch' },
-  { name: 'Curl',            slug: 'curl', bg: '#ffffff' },
   { name: 'Postman',         icon: 'postman' },
   { name: 'Webhooks',        slug: 'webhooks', bg: '#ffffff' },
-  { name: 'Websocket',       slug: 'websocket', bg: '#ffffff' },
-  { name: 'Mcp',             slug: 'mcp-icon', bg: '#ffffff' },
+  { name: 'WebSocket',       slug: 'websocket', bg: '#ffffff' },
+  { name: 'MCP',             slug: 'mcp-icon', bg: '#ffffff' },
 
   // ─── 4. Databases & ORM & Caching (11) ────────────
   { name: 'MySQL',           icon: 'mysql' },
   { name: 'TiDB',            url: 'https://cdn.simpleicons.org/tidb/E30C34', bg: '#ffffff' },
   { name: 'PostgreSQL',      icon: 'postgres' },
-  { name: 'Sqlite',          icon: 'sqlite' },
-  { name: 'Chai',            slug: 'neon', bg: '#ffffff' },
+  { name: 'SQLite',          icon: 'sqlite' },
   { name: 'Prisma',          icon: 'prisma' },
   { name: 'Drizzle',          slug: 'drizzle-orm', bg: '#ffffff' },
   { name: 'Redis',           icon: 'redis' },
   { name: 'Upstash',         slug: 'upstash' },
+  { name: 'QStash',          slug: 'upstash' },
   { name: 'Supabase',        icon: 'supabase' },
   { name: 'Neon',        slug: 'neon-icon' },
 
   // ─── 5. Cloud, DevOps & Edge (9) ──────────────────
   { name: 'Cloudflare',      icon: 'cloudflare' },
   { name: 'Workers',         icon: 'workers' },
+  { name: 'R2',              icon: 'cloudflare' },
+  { name: 'D1',              icon: 'cloudflare' },
+  { name: 'KV',              icon: 'cloudflare' },
   { name: 'Render',          url: 'https://cdn.simpleicons.org/render/000000', bg: '#ffffff' },
   { name: 'Vercel',          icon: 'vercel' },
   { name: 'Docker',          icon: 'docker' },
   { name: 'GitHub Actions',  icon: 'githubactions' },
   { name: 'Nginx',           slug: 'nginx' },
-  { name: 'Terminal',        slug: 'terminal', bg: '#ffffff' },
   { name: 'Bash',            icon: 'bash' },
 
   // ─── 6. AI & Assistants (6) ───────────────────────
   { name: 'Groq',            slug: 'groq', bg: '#ffffff' },
   { name: 'Claude',          slug: 'claude-icon', bg: '#ffffff' },
-  { name: 'Claude-code',     slug: 'claude-code' },
-  { name: 'Gemin',           slug: 'google-gemini', bg: '#ffffff' },
-  { name: 'Github-copilot',  slug: 'github-copilot', bg: '#ffffff' },
+  { name: 'Claude Code',     slug: 'claude-code' },
+  { name: 'Gemini',           slug: 'google-gemini', bg: '#ffffff' },
+  { name: 'GitHub Copilot',  slug: 'github-copilot', bg: '#ffffff' },
   { name: 'Antigravity',     slug: 'google-antigravity-icon' },
 
   // ─── 7. Testing & Quality (3) ─────────────────────
@@ -93,17 +90,12 @@ const skills: Skill[] = [
   { name: 'Eslint',          slug: 'eslint' },
 
   // ─── 8. Formats & Config (5) ──────────────────────
-  { name: 'Env',             slug: 'env', bg: '#ffffff' },
-  { name: 'Json',            slug: 'json' },
-  { name: 'Yaml',            slug: 'yaml', bg: '#ffffff' },
-  { name: 'Md',              icon: 'md' },
 
   // ─── 9. Tools, Editor & Package Managers (12) ─────
   { name: 'Git',             icon: 'git' },
   { name: 'GitHub',          icon: 'github' },
   { name: 'Vscode',          icon: 'vscode' },
   { name: 'Figma',           icon: 'figma' },
-  { name: 'Npm',             icon: 'npm' },
   { name: 'Pnpm',            icon: 'pnpm' },
 ];
 ---
