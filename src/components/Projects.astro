@@ -13,8 +13,8 @@
       </h2>
     </div>
     <p class="text-sm text-[#c9c2dc] max-w-[520px] m-0">
-      <span class="i18n-en">Ordered by weight: real client work → startup → large systems → strong coursework → creative coding. All details are from verified repos.</span>
-      <span class="i18n-th">เรียงตามน้ำหนัก: งานลูกค้าจริง → สตาร์ทอัพ → ระบบขนาดใหญ่ → ผลงานเรียนดีเด่น → งานเชิงสร้างสรรค์ ข้อมูลตรวจสอบจากโค้ดจริง</span>
+      <span class="i18n-en">Ordered by weight: real client work → real-world products → large systems → strong coursework → creative coding. All details are from verified repos.</span>
+      <span class="i18n-th">เรียงตามน้ำหนัก: งานลูกค้าจริง → ผลิตภัณฑ์ใช้งานจริง → ระบบขนาดใหญ่ → ผลงานเรียนดีเด่น → งานเชิงสร้างสรรค์ ข้อมูลตรวจสอบจากโค้ดจริง</span>
     </p>
   </div>
 
@@ -37,8 +37,8 @@
             AMPH — ดนตรี &amp; บุคลากร
           </h3>
           <p class="text-sm text-[#c9c2dc] leading-relaxed mt-2">
-            <span class="i18n-en">A live catalog and booking platform connecting event organizers with musicians, producers and production crews — searchable profiles, with every booking conversation handing off to LINE.</span>
-            <span class="i18n-th">แพลตฟอร์มแคตตาล็อกและระบบติดต่อจองตัวนักดนตรี โปรดิวเซอร์ และทีมงานโปรดักชัน สำหรับผู้จัดอีเวนต์ พร้อมระบบค้นหาโปรไฟล์และการส่งต่องานต่อไปยัง LINE อัตโนมัติ</span>
+            <span class="i18n-en">Event organizers struggled to discover and book verified musicians and production crews in one place while the client faced a tight hosting budget — solved with a searchable catalog, automatic LINE booking handoff, and a zero-cost Cloudflare R2 CDN architecture.</span>
+            <span class="i18n-th">แก้ปัญหาผู้จัดอีเวนต์ที่หาตัวและติดต่อจองนักดนตรี/ทีมโปรดักชันได้ยาก พร้อมโจทย์งบเซิร์ฟเวอร์จำกัดของลูกค้า — สร้างแพลตฟอร์มแคตตาล็อกค้นหาโปรไฟล์ ส่งต่องานเข้า LINE อัตโนมัติ และใช้ Cloudflare R2 CDN ลดต้นทุนโฮสต์</span>
           </p>
           <div class="flex flex-wrap gap-1.5 mt-3">
             <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">TypeScript</span>
@@ -109,36 +109,54 @@
       </div>
     </article>
 
-    <!-- สตาร์ทอัพ  -->
+    <!-- Cafe Translate -->
     <article class="rounded-2xl p-4.5 sm:p-5 bg-gradient-to-b from-white/[0.055] to-white/[0.02] border border-white/10 flex flex-col justify-between min-h-[210px]">
       <div>
         <div class="flex justify-between items-center gap-3">
           <span class="font-mono-code text-[11px] uppercase tracking-wider text-[#ffb347]">
-            <span class="i18n-en">Startup · In development</span>
-            <span class="i18n-th">สตาร์ทอัพ · กำลังพัฒนา</span>
+            <span class="i18n-en">Real-World Product · Live</span>
+            <span class="i18n-th">ผลิตภัณฑ์ใช้งานจริง · ออนไลน์แล้ว</span>
           </span>
-          <span class="font-mono-code text-xs text-[#c9c2dc]">2026 —</span>
+          <span class="font-mono-code text-xs text-[#c9c2dc]">2026</span>
         </div>
         <h3 class="i18n-en font-heading text-lg sm:text-xl font-bold tracking-tight text-white mt-1.5">
-          Startup — Platform for Service Businesses b2b
+          Cafe Translate — Real-Time Counter Translator
         </h3>
         <h3 class="i18n-th font-heading text-lg sm:text-xl font-bold tracking-tight text-white mt-1.5">
-          สตาร์ทอัพ — แพลตฟอร์มสำหรับธุรกิจบริการ
+          Cafe Translate — แอปแปลภาษาหน้าร้านแบบเรียลไทม์
         </h3>
         <p class="text-sm text-[#c9c2dc] leading-relaxed mt-2">
-          <span class="i18n-en">A platform for service businesses for thai people in USA, being built edge-first on Cloudflare by a two-person team.</span>
-          <span class="i18n-th">แพลตฟอร์มสำหรับธุรกิจบริการสำหรับคนไทยในอเมริการ พัฒนาแบบ Edge-first บน Cloudflare โดยทีม 2 คน</span>
+          <span class="i18n-en">Built for a Phuket cafe whose staff don’t speak English or Russian. Unlike Google Translate — which requires manual language swapping, breaks on noisy counters, and translates Russian → Thai awkwardly — this ฿0/mo iPhone PWA locks onto TH ↔ EN/RU with auto-direction flip, cafe-context LLM translation, sea-breeze/espresso noise presets, a 1-tap trilingual phrasebook, and a flip-to-customer display powered by Groq Whisper &amp; Cloudflare Edge.</span>
+          <span class="i18n-th">แก้ปัญหาหน้าร้านคาเฟ่ในภูเก็ตที่พนักงานพูดภาษาอังกฤษและรัสเซียไม่ได้ แตกต่างจาก Google Translate ที่ต้องคอยกดสลับภาษา แปลเสียงเพี้ยนเวลาเสียงดัง และแปลรัสเซีย→ไทยไม่เป็นธรรมชาติ — พัฒนาเป็น iPhone PWA ฟรี ฿0/เดือน ล็อกภาษา TH ↔ EN/RU สลับทิศอัตโนมัติ แปลตามบริบทคาเฟ่ด้วย LLM มีโหมดตัดเสียงลม/เครื่องชงกาแฟ คลังประโยคหน้าร้าน 1 แตะ และจอใหญ่ยื่นให้ลูกค้าดู ขับเคลื่อนด้วย Groq Whisper และ Cloudflare Edge</span>
         </p>
         <p class="text-xs text-[#e9e2ff] font-bold mt-2">
-          <span class="i18n-en">Role: Project Manager &amp; Infrastructure</span>
-          <span class="i18n-th">บทบาท: Project Manager &amp; Infrastructure</span>
+          <span class="i18n-en">Role: Solo Developer &amp; Architect</span>
+          <span class="i18n-th">บทบาท: ผู้พัฒนาและออกแบบสถาปัตยกรรม</span>
         </p>
+        <div class="flex flex-wrap gap-1.5 mt-3">
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">TypeScript</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">React 19</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Vite</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Tailwind CSS</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">shadcn/ui</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">PWA</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Web Speech API</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Hono</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Zod</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Cloudflare Pages</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Cloudflare Workers</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Cloudflare D1</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">SQLite</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Groq</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Whisper STT</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">LLM Fallback</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">GitHub Actions</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">OWASP Security</span>
+        </div>
       </div>
-      <div class="mt-4 pt-2">
-        <span class="text-xs font-medium text-[#c9c2dc]">
-          <span class="i18n-en">Founder · In development — no public link yet</span>
-          <span class="i18n-th">ผู้ก่อตั้ง · อยู่ระหว่างพัฒนา — ยังไม่เปิดเผยสาธารณะ</span>
-        </span>
+      <div class="flex gap-2 flex-wrap items-center mt-4 pt-2">
+        <a class="text-xs font-bold px-3 py-1.5 rounded-full bg-white text-gray-950 hover:bg-[#f0f0f0] hover:border-[#f0f0f0] active:scale-[0.98] transition-all border border-white" href="https://cafe-translate.pages.dev" data-preview-img="/previews/cafe-translate.webp" target="_blank" rel="noopener">Live ↗</a>
+        <a class="text-xs font-bold px-3 py-1.5 rounded-full border border-white/20 text-white hover:bg-white/10 hover:border-white/35 transition-colors" href="https://github.com/hazeco/cafe-translate" data-preview-img="/previews/gh-cafe-translate.webp" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </article>
 
@@ -159,8 +177,8 @@
           EasyCheck — แพลตฟอร์มการเข้างานของพนักงาน
         </h3>
         <p class="text-sm text-[#c9c2dc] leading-relaxed mt-2">
-          <span class="i18n-en">Attendance and workforce management with GPS-geofenced, photo-verified check-ins — rebuilt from a Vite frontend into a full-stack platform with an Express / Prisma API.</span>
-          <span class="i18n-th">ระบบบันทึกเวลาทำงานและจัดการพนักงาน ตรวจสอบพิกัด GPS และยืนยันตัวตนด้วยภาพถ่าย พร้อม API หลังบ้านด้วย Express และ Prisma</span>
+          <span class="i18n-en">Solves buddy punching, fake check-ins, and manual timesheet reconciliation — enforces GPS-geofenced, photo-verified attendance with real-time alerts and automated Excel/PDF reports on Next.js, Express, and Prisma.</span>
+          <span class="i18n-th">แก้ปัญหาการลงเวลาแทน ตอกบัตรปลอม และสรุปชั่วโมงทำงานด้วยมือ — บังคับตรวจสอบพิกัด GPS พร้อมถ่ายภาพยืนยันตัวตน แจ้งเตือนเรียลไทม์ และออกรายงาน Excel/PDF อัตโนมัติด้วย Next.js, Express และ Prisma</span>
         </p>
         <p class="text-xs text-[#e9e2ff] font-bold mt-2">
           <span class="i18n-en">Role: Project Manager &amp; Infrastructure</span>
@@ -228,8 +246,8 @@
           KeyStay — ระบบหลังบ้านโรงแรม
         </h3>
         <p class="text-sm text-[#c9c2dc] leading-relaxed mt-2">
-          <span class="i18n-en">Back-office for small boutique hotels (5–10 rooms) — front desk, housekeeping and manager workflows across ~100 APIs, as serverless microservices with an outbox pattern.</span>
-          <span class="i18n-th">ระบบหลังบ้านโรงแรมบูทีค (5–10 ห้อง) — แผนกต้อนรับ งานแม่บ้าน และผู้จัดการ ออกแบบรอบรับ ~100 APIs แบบไมโครเซอร์วิสบน Serverless พร้อม Outbox Pattern</span>
+          <span class="i18n-en">Small boutique hotels (5–10 rooms) can’t justify bloated enterprise PMS pricing, yet paper/Excel leads to double-bookings and missed housekeeping — solved with a lightweight ~100-API serverless microservices back-office using the Outbox Pattern on Cloudflare.</span>
+          <span class="i18n-th">แก้ปัญหาโรงแรมบูทีคขนาดเล็ก (5–10 ห้อง) ที่ซื้อระบบ PMS ราคาแพงไม่ไหว แต่จดมือ/Excel ก็เกิดจองซ้อนและพลาดคิวแม่บ้าน — ออกแบบระบบหลังบ้าน Serverless ~100 APIs แบบไมโครเซอร์วิสพร้อม Outbox Pattern บน Cloudflare</span>
         </p>
         <p class="text-xs text-[#e9e2ff] font-bold mt-2">
           <span class="i18n-en">Role: Project Manager &amp; Infrastructure</span>
@@ -276,24 +294,24 @@
       <div>
         <div class="flex justify-between items-center gap-3">
           <span class="font-mono-code text-[11px] uppercase tracking-wider text-[#ffb347]">
-            <span class="i18n-en">Course · CSI402</span>
-            <span class="i18n-th">วิชาเรียน · CSI402</span>
+            <span class="i18n-en">Course · CSI402 · Live</span>
+            <span class="i18n-th">วิชาเรียน · CSI402 · ออนไลน์แล้ว</span>
           </span>
           <span class="font-mono-code text-xs text-[#c9c2dc]">2026</span>
         </div>
         <h3 class="i18n-en font-heading text-lg sm:text-xl font-bold tracking-tight text-white mt-1.5">
-          FriendHouse — Figure Shop E-Commerce
+          FriendHouse — Figure Preorder &amp; Shop Management
         </h3>
         <h3 class="i18n-th font-heading text-lg sm:text-xl font-bold tracking-tight text-white mt-1.5">
-          FriendHouse — ร้านค้าฟิกเกอร์ออนไลน์
+          FriendHouse — ระบบพรีออเดอร์และจัดการร้านฟิกเกอร์
         </h3>
         <p class="text-sm text-[#c9c2dc] leading-relaxed mt-2">
-          <span class="i18n-en">Full-stack e-commerce for a figure shop — products, cart, pre-orders, promotions, receipts and a points/rewards system on a 15-table MySQL schema.</span>
-          <span class="i18n-th">ระบบอีคอมเมิร์ซร้านฟิกเกอร์เต็มรูปแบบ — สินค้า ตะกร้า สั่งจองล่วงหน้า โปรโมชัน ใบเสร็จ และระบบแต้มสะสม บนฐานข้อมูล MySQL 15 ตาราง</span>
+          <span class="i18n-en">Anime figure shops struggle with scattered preorder tracking, stock errors, and unlogged multi-role edits — solved with a 5-role shop &amp; preorder platform (1-click demo login, 3D viewer, promotions, rewards, accounting &amp; audit logs) across 44 pages on 15-table MySQL/TiDB Cloud, Cloudflare R2 media, and Render.</span>
+          <span class="i18n-th">แก้ปัญหาร้านฟิกเกอร์ที่คิวพรีออเดอร์ สต็อก และบัญชีหลายฝ่ายกระจัดกระจายและตรวจสอบย้อนหลังยาก — สร้างระบบจัดการร้าน 5 บทบาท (Demo Login, 3D Viewer, โปรโมชัน, แต้มสะสม, รายงานบัญชี &amp; Audit Log) 44 หน้า บน MySQL/TiDB Cloud 15 ตาราง, Cloudflare R2 และ Render</span>
         </p>
         <p class="text-xs text-[#e9e2ff] font-bold mt-2">
-          <span class="i18n-en">Role: Solo developer &amp; Self-leader</span>
-          <span class="i18n-th">บทบาท: ผู้พัฒนาคนเดียวฟรีแลนซ์ &amp; ผู้นำตัวเอง</span>
+          <span class="i18n-en">Role: Full-Stack Developer &amp; Infrastructure</span>
+          <span class="i18n-th">บทบาท: นักพัฒนา Full-Stack &amp; Infrastructure</span>
         </p>
         <div class="flex flex-wrap gap-1.5 mt-3">
           <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">C#</span>
@@ -303,14 +321,23 @@
           <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Entity Framework Core</span>
           <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Pomelo</span>
           <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">MySQL</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">TiDB Cloud</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Cloudflare R2</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">AWS SDK S3</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">ImageSharp</span>
           <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">BCrypt</span>
           <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Tailwind CSS</span>
           <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Tailwind CLI</span>
           <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Session Auth</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">3D Model Viewer</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Docker</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">Render</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">GitHub Actions</span>
         </div>
       </div>
-      <div class="mt-4 pt-2">
-        <a class="text-xs font-bold px-3 py-1.5 rounded-full border border-white/20 text-white hover:bg-white/10 transition-colors inline-block" href="https://github.com/hazeco/CSI402" target="_blank" rel="noopener">GitHub ↗</a>
+      <div class="flex gap-2 flex-wrap items-center mt-4 pt-2">
+        <a class="text-xs font-bold px-3 py-1.5 rounded-full bg-white text-gray-950 hover:bg-[#f0f0f0] hover:border-[#f0f0f0] active:scale-[0.98] transition-all border border-white" href="https://friendhouse.onrender.com/" data-preview-img="/previews/friendhouse.webp" target="_blank" rel="noopener">Live ↗</a>
+        <a class="text-xs font-bold px-3 py-1.5 rounded-full border border-white/20 text-white hover:bg-white/10 hover:border-white/35 transition-colors" href="https://github.com/hazeco/FriendHouse" data-preview-img="/previews/gh-friendhouse.webp" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </article>
 
@@ -331,8 +358,8 @@
           MusicGear — ระบบอีคอมเมิร์ซร้านเครื่องดนตรี
         </h3>
         <p class="text-sm text-[#c9c2dc] leading-relaxed mt-2">
-          <span class="i18n-en">E-commerce for a music instrument store with customer, staff and admin roles — planned and delivered as a 3-person team project.</span>
-          <span class="i18n-th">ระบบอีคอมเมิร์ซร้านเครื่องดนตรี แบ่งบทบาทลูกค้า พนักงาน และผู้ดูแลระบบ — วางแผนและพัฒนาในทีม 3 คน</span>
+          <span class="i18n-en">Solves fragmented catalog, order fulfillment, and Thai online payment workflows for a music instrument store — separates customer, staff, and admin roles on a microservices architecture with Omise payments, Upstash Redis/QStash, and Cloudflare Workers (3-person team).</span>
+          <span class="i18n-th">แก้ปัญหาการจัดการคลังเครื่องดนตรี ออเดอร์ และการชำระเงินออนไลน์ที่กระจัดกระจาย — แยกสิทธิ์ลูกค้า พนักงาน และผู้ดูแลระบบบนสถาปัตยกรรมไมโครเซอร์วิส พร้อมรับชำระเงินผ่าน Omise, Upstash Redis/QStash และ Cloudflare Workers (ทีม 3 คน)</span>
         </p>
         <p class="text-xs text-[#e9e2ff] font-bold mt-2">
           <span class="i18n-en">Role: Project Manager &amp; Infrastructure</span>
@@ -400,8 +427,8 @@
           Fly Calcium Band — ศิลปะแบบโต้ตอบได้
         </h3>
         <p class="text-sm text-[#c9c2dc] leading-relaxed mt-2">
-          <span class="i18n-en">Click neurons, watch them glow like calcium imaging, and hear every spike become a note — inspired by the FlyWire connectome, with MIDI export. Synthetic data, honestly labelled.</span>
-          <span class="i18n-th">คลิกเซลล์ประสาท ดูการเปล่งแสงแบบ Calcium Imaging และฟังเสียงตัวโน้ตตามการทำงานของเซลล์ ได้รับแรงบันดาลใจจาก FlyWire Connectome รองรับการส่งออกไฟล์ MIDI</span>
+          <span class="i18n-en">Neuroscience connectome data is dense and hard to explore intuitively — turned into a playful browser art toy inspired by FlyWire where clicking neurons triggers calcium-imaging glows and musical notes, with MIDI export (synthetic data, honestly labelled).</span>
+          <span class="i18n-th">เปลี่ยนข้อมูลโครงข่ายประสาทที่ซับซ้อนและเข้าใจยากให้จับต้องได้ผ่านของเล่นศิลปะบนเบราว์เซอร์ที่ได้แรงบันดาลใจจาก FlyWire Connectome — คลิกเซลล์ประสาทเพื่อดูการเปล่งแสงแบบ Calcium Imaging พร้อมแปลงเป็นเสียงดนตรีและส่งออกไฟล์ MIDI</span>
         </p>
         <div class="flex flex-wrap gap-1.5 mt-3">
           <span class="text-xs font-semibold px-2 py-0.5 rounded-full border border-white/10 bg-black/30 text-[#efeaff]">HTML</span>
@@ -426,14 +453,25 @@
       <span class="i18n-en">More on GitHub</span>
       <span class="i18n-th">โปรเจกต์อื่นๆ บน GitHub</span>
     </div>
-    <div class="flex flex-wrap gap-2">
-      <a href="https://github.com/Scramble-Quest/Scramble_Quest" target="_blank" rel="noopener" class="text-xs sm:text-[13px] font-semibold px-3 py-2 rounded-full border border-white/10 bg-white/5 hover:border-white/30 transition-colors text-white">
-        Scramble Quest <small class="text-[#c9c2dc] font-normal">· English word game · 2025</small>
-      </a>
-      <a href="https://github.com/just-chills/chilltopup" target="_blank" rel="noopener" class="text-xs sm:text-[13px] font-semibold px-3 py-2 rounded-full border border-white/10 bg-white/5 hover:border-white/30 transition-colors text-white">
+    <div class="flex flex-col sm:flex-row sm:flex-wrap gap-2">
+      <div class="flex flex-wrap items-center justify-between sm:justify-start gap-2 text-xs sm:text-[13px] font-semibold px-3.5 py-2.5 sm:pl-3 sm:pr-2 sm:py-1.5 rounded-2xl sm:rounded-full border border-white/10 bg-white/5 hover:border-white/25 transition-colors text-white w-full sm:w-auto">
+        <span class="leading-snug">Scramble Quest <small class="text-[#c9c2dc] font-normal">· English word game · 2025</small></span>
+        <span class="inline-flex items-center gap-1.5 shrink-0">
+          <a href="https://scramble-quest.github.io/Scramble_Quest/" data-preview-img="/previews/scramble-quest.webp" target="_blank" rel="noopener" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-white text-gray-950 hover:bg-[#f0f0f0] transition-colors">Live ↗</a>
+          <a href="https://github.com/Scramble-Quest/Scramble_Quest" data-preview-img="/previews/gh-scramble-quest.webp" target="_blank" rel="noopener" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full border border-white/20 text-white hover:bg-white/10 transition-colors">GitHub ↗</a>
+        </span>
+      </div>
+      <div class="flex flex-wrap items-center justify-between sm:justify-start gap-2 text-xs sm:text-[13px] font-semibold px-3.5 py-2.5 sm:pl-3 sm:pr-2 sm:py-1.5 rounded-2xl sm:rounded-full border border-white/10 bg-white/5 hover:border-white/25 transition-colors text-white w-full sm:w-auto">
+        <span class="leading-snug">SCA (Sripatum Communication Associate) <small class="text-[#c9c2dc] font-normal">· SPU student–professor portal · 2024</small></span>
+        <span class="inline-flex items-center gap-1.5 shrink-0">
+          <a href="https://hazeco.github.io/SCA-Sripatum-Communication-Associate/index.html" data-preview-img="/previews/sca.webp" target="_blank" rel="noopener" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-white text-gray-950 hover:bg-[#f0f0f0] transition-colors">Live ↗</a>
+          <a href="https://github.com/hazeco/SCA-Sripatum-Communication-Associate" data-preview-img="/previews/gh-sca.webp" target="_blank" rel="noopener" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full border border-white/20 text-white hover:bg-white/10 transition-colors">GitHub ↗</a>
+        </span>
+      </div>
+      <a href="https://github.com/just-chills/chilltopup" target="_blank" rel="noopener" class="text-xs sm:text-[13px] font-semibold px-3.5 py-2.5 sm:px-3 sm:py-2 rounded-2xl sm:rounded-full border border-white/10 bg-white/5 hover:border-white/30 transition-colors text-white w-full sm:w-auto leading-snug">
         ChillTopUp <small class="text-[#c9c2dc] font-normal">· News + Why + Footer · 2025</small>
       </a>
-      <a href="https://github.com/just-chills/fileHandler" target="_blank" rel="noopener" class="text-xs sm:text-[13px] font-semibold px-3 py-2 rounded-full border border-white/10 bg-white/5 hover:border-white/30 transition-colors text-white">
+      <a href="https://github.com/just-chills/fileHandler" target="_blank" rel="noopener" class="text-xs sm:text-[13px] font-semibold px-3.5 py-2.5 sm:px-3 sm:py-2 rounded-2xl sm:rounded-full border border-white/10 bg-white/5 hover:border-white/30 transition-colors text-white w-full sm:w-auto leading-snug">
         ScoopDrive / FileHandler <small class="text-[#c9c2dc] font-normal">· CSI203 · 2026</small>
       </a>
     </div>

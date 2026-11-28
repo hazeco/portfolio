@@ -29,31 +29,26 @@
 
   const LOCAL_PREVIEW_BY_URL: Record<string, string> = {
     'https://a-mph.com': '/previews/amph.webp',
+    'https://cafe-translate.pages.dev': '/previews/cafe-translate.webp',
     'https://easychecks.easycheck.workers.dev': '/previews/easycheck.webp',
     'https://keystay-web.khetsophon-ain.workers.dev': '/previews/keystay.webp',
+    'https://friendhouse.onrender.com': '/previews/friendhouse.webp',
     'https://musicgear-web.thunderwolf2209.workers.dev': '/previews/musicgear.webp',
     'https://fly-calcium-band.fly-calcium-band.workers.dev': '/previews/fly-calcium-band.webp',
+    'https://scramble-quest.github.io/Scramble_Quest': '/previews/scramble-quest.webp',
+    'https://hazeco.github.io/SCA-Sripatum-Communication-Associate/index.html': '/previews/sca.webp',
     'https://github.com/hazeco': '/previews/gh-hazeco.webp',
+    'https://github.com/hazeco/cafe-translate': '/previews/gh-cafe-translate.webp',
     'https://github.com/EasyChecks/easychecks': '/previews/gh-easychecks.webp',
     'https://github.com/csi204/keystay': '/previews/gh-keystay.webp',
-    'https://github.com/hazeco/CSI402': '/previews/gh-csi402.webp',
+    'https://github.com/hazeco/FriendHouse': '/previews/gh-friendhouse.webp',
     'https://github.com/csi204/musicgear': '/previews/gh-musicgear.webp',
     'https://github.com/hazeco/fly-calcium-band': '/previews/gh-fly-calcium-band.webp',
     'https://github.com/Scramble-Quest/Scramble_Quest': '/previews/gh-scramble-quest.webp',
+    'https://github.com/hazeco/SCA-Sripatum-Communication-Associate': '/previews/gh-sca.webp',
     'https://github.com/just-chills/chilltopup': '/previews/gh-chilltopup.webp',
     'https://github.com/just-chills/fileHandler': '/previews/gh-filehandler.webp',
   };
-
-  const NO_MSHOT_HOSTS = new Set([
-    'facebook.com',
-    'web.facebook.com',
-    'm.facebook.com',
-    'instagram.com',
-    'www.instagram.com',
-    'linkedin.com',
-    'www.linkedin.com',
-    'discord.com',
-  ]);
 
   const previewCache = new Map<string, CacheEntry>();
   let prefetched = false;
@@ -62,7 +57,6 @@
     if (a.dataset.previewLock === 'true') return null;
     if (a.pathname.toLowerCase().endsWith('.pdf')) return null;
     if (!a.href.startsWith('http')) return null;
-    if (NO_MSHOT_HOSTS.has(a.hostname.toLowerCase())) return null;
     return 'https://s.wordpress.com/mshots/v1/' + encodeURIComponent(a.href) + '?w=600';
   }
 

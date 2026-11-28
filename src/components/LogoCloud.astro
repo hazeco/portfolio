@@ -10,10 +10,12 @@
 // ────────────────────────────────────────────────────────────────────────────
 
 type Skill =
-  | { name: string; icon: string; slug?: never; bg?: never }
-  | { name: string; slug: string; bg?: string; icon?: never };
+  | { name: string; icon: string; slug?: never; url?: never; bg?: never }
+  | { name: string; slug: string; bg?: string; icon?: never; url?: never }
+  | { name: string; url: string; bg?: string; icon?: never; slug?: never };
 
 function src(s: Skill) {
+  if (s.url) return s.url;
   return s.icon
     ? `https://skillicons.dev/icons?i=${s.icon}`
     : `https://devicons.io/devicons/icons/${s.slug}.svg`;
@@ -53,8 +55,9 @@ const skills: Skill[] = [
   { name: 'Websocket',       slug: 'websocket', bg: '#ffffff' },
   { name: 'Mcp',             slug: 'mcp-icon', bg: '#ffffff' },
 
-  // ─── 4. Databases & ORM & Caching (8) ─────────────
+  // ─── 4. Databases & ORM & Caching (11) ────────────
   { name: 'MySQL',           icon: 'mysql' },
+  { name: 'TiDB',            url: 'https://cdn.simpleicons.org/tidb/E30C34', bg: '#ffffff' },
   { name: 'PostgreSQL',      icon: 'postgres' },
   { name: 'Sqlite',          icon: 'sqlite' },
   { name: 'Chai',            slug: 'neon', bg: '#ffffff' },
@@ -65,16 +68,19 @@ const skills: Skill[] = [
   { name: 'Supabase',        icon: 'supabase' },
   { name: 'Neon',        slug: 'neon-icon' },
 
-  // ─── 5. Cloud, DevOps & Edge (8) ──────────────────
+  // ─── 5. Cloud, DevOps & Edge (9) ──────────────────
   { name: 'Cloudflare',      icon: 'cloudflare' },
   { name: 'Workers',         icon: 'workers' },
+  { name: 'Render',          url: 'https://cdn.simpleicons.org/render/000000', bg: '#ffffff' },
   { name: 'Vercel',          icon: 'vercel' },
   { name: 'Docker',          icon: 'docker' },
+  { name: 'GitHub Actions',  icon: 'githubactions' },
   { name: 'Nginx',           slug: 'nginx' },
   { name: 'Terminal',        slug: 'terminal', bg: '#ffffff' },
   { name: 'Bash',            icon: 'bash' },
 
-  // ─── 6. AI & Assistants (5) ───────────────────────
+  // ─── 6. AI & Assistants (6) ───────────────────────
+  { name: 'Groq',            slug: 'groq', bg: '#ffffff' },
   { name: 'Claude',          slug: 'claude-icon', bg: '#ffffff' },
   { name: 'Claude-code',     slug: 'claude-code' },
   { name: 'Gemin',           slug: 'google-gemini', bg: '#ffffff' },
@@ -115,7 +121,7 @@ const skills: Skill[] = [
   <div class="lc-row relative flex flex-wrap gap-x-1 sm:gap-x-1.5 gap-y-2 justify-center items-center min-h-[96px] sm:min-h-[104px]" id="lcRow">
     {skills.map((item) => (
       <div class="lc-item flex flex-col items-center gap-1 min-w-0 flex-1 basis-0 text-center cursor-default">
-        {item.slug ? (
+        {item.slug || item.url ? (
           <div
             class="w-[42px] h-[42px] sm:w-[48px] sm:h-[48px] rounded-[10px] sm:rounded-[11.5px] flex items-center justify-center p-2.5 sm:p-3 shadow-md shrink-0 my-0.5"
             style={{ backgroundColor: item.bg || '#242938' }}
