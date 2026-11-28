@@ -165,6 +165,12 @@
     let activeLink: HTMLAnchorElement | null = null;
 
     function describeLink(a: HTMLAnchorElement) {
+      if (a.dataset.previewTitle || a.dataset.previewDesc) {
+        return {
+          title: a.dataset.previewTitle || (a.textContent || '').trim() || a.href,
+          desc: a.dataset.previewDesc || 'Opens ' + a.href + ' in a new tab.',
+        };
+      }
       const card = a.closest('article, .contact, .skills, footer, div');
       let title = (a.textContent || '').trim().replace(/\s+/g, ' ').replace(/↗/g, '').trim();
       let desc = '';
